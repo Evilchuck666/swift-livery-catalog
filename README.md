@@ -1,4 +1,4 @@
-# 🍋 Livery Catalogue — Suzuki Swift Sport ZC33S
+# 🍋 Livery Catalog — Suzuki Swift Sport ZC33S
 
 ![Platform](https://img.shields.io/badge/platform-Web-blue)
 ![HTML](https://img.shields.io/badge/HTML-5-blue)
@@ -8,9 +8,9 @@
 [![License](https://img.shields.io/badge/license-GPLv3-green)](LICENSE)
 [![Build and tests](https://github.com/Evilchuck666/swift-livery-catalog/actions/workflows/checks.yaml/badge.svg?branch=main)](https://github.com/Evilchuck666/swift-livery-catalog/actions/workflows/checks.yaml)
 
-**Every angle, colour and resource of a Suzuki Swift Sport livery, in one page.**
+**Every angle, color and resource of a Suzuki Swift Sport livery, in one page.**
 
-A static visual catalogue of vinyl livery designs for the Suzuki Swift Sport ZC33S. Displays renders by angle and view, colour specifications (HEX, RGB, HSV, CMYK), kamon and kanji production resources, and 3D model assets.
+A static visual catalog of vinyl livery designs for the Suzuki Swift Sport ZC33S. Displays renders by angle and view, color specifications (HEX, RGB, HSV, CMYK), kamon and kanji production resources, and 3D model assets.
 
 No build system. No backend. No Node dependencies. Pure HTML, CSS and JavaScript.
 
@@ -19,10 +19,10 @@ No build system. No backend. No Node dependencies. Pure HTML, CSS and JavaScript
 ## ✨ Features
 
 - Renders of each livery by angle and view, with a lightbox.
-- Colour specifications in HEX, RGB, HSV and CMYK.
+- Color specifications in HEX, RGB, HSV and CMYK.
 - Kamon and kanji production resources, with contextual previews.
 - 3D model renders.
-- Filters across the gallery and resources, and a ZIP download of the catalogue.
+- Filters across the gallery and resources, and a ZIP download of the catalog.
 - An **About** tab loaded from versioned Markdown files.
 
 ## 🚀 Getting started
@@ -37,10 +37,10 @@ python3 -m http.server 8080
 
 **Option B — Double-click**
 
-Open `index.html` directly from the file manager (`file://`). The gallery and resources tabs work offline. The About tab and the catalogue ZIP download require HTTP and will not work over `file://`.
+Open `index.html` directly from the file manager (`file://`). The gallery and resources tabs work offline. The About tab and the catalog ZIP download require HTTP and will not work over `file://`.
 
 The image assets in `resources/` are not versioned, so a fresh clone shows an
-empty catalogue until you add them and run the build script. See the
+empty catalog until you add them and run the build script. See the
 [technical guide](TECHNICAL_GUIDE.md) for the folder layout and build steps.
 
 ## 📋 Requirements
@@ -51,7 +51,7 @@ empty catalogue until you add them and run the build script. See the
 pip install Pillow
 ```
 
-No requirements to view the catalogue — any modern browser works.
+No requirements to view the catalog — any modern browser works.
 
 ## 📚 Learn more
 
@@ -61,4 +61,4 @@ No requirements to view the catalogue — any modern browser works.
 
 ## ⚖️ License
 
-Livery Catalogue is free software released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE).
+Livery Catalog is free software released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE).
