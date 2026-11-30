@@ -1,8 +1,8 @@
-# Livery Catalogue technical guide
+# Livery Catalog technical guide
 
 [Back to the project overview](README.md)
 
-The Livery Catalogue is a static site in plain HTML, CSS and JavaScript. A
+The Livery Catalog is a static site in plain HTML, CSS and JavaScript. A
 Python script builds its thumbnails and data file from local image assets.
 
 ## Project structure
@@ -63,14 +63,14 @@ Python script builds its thumbnails and data file from local image assets.
 |-------|-------------|
 | `livery` | Name shown in the UI |
 | `glyph` | Decorative kanji identifying the livery |
-| `hex` | Main colour in hexadecimal (`#RRGGBB`) |
+| `hex` | Main color in hexadecimal (`#RRGGBB`) |
 | `rgb` | RGB values as integer array `[R, G, B]` |
 | `hsv` | HSV values as float array `[H, S, V]` (H in degrees, S and V in %) |
 | `cmyk` | CMYK values as float array `[C, M, Y, K]` (in %) |
 
 3. Add the **16 required PNGs** (see list below).
 
-4. Regenerate the catalogue:
+4. Regenerate the catalog:
 
 ```bash
 python3 resources/scripts/build-site.py
@@ -82,7 +82,7 @@ python3 resources/scripts/build-site.py
 
 | Flag | Description |
 |------|-------------|
-| _(none)_ | Run all steps: thumbnails + catalogue |
+| _(none)_ | Run all steps: thumbnails + catalog |
 | `--thumbs` | All thumbnails (equivalent to all `--thumbs-*` flags combined) |
 | `--thumbs-livery` | WebP 1600×900 + 640×360 thumbnail for each livery PNG |
 | `--thumbs-3d` | 360×360 square thumbnails for 3D renders (preserves alpha) |
@@ -153,7 +153,7 @@ Both files support a limited Markdown subset: headings (`##`, `###`), **bold**, 
 
 ## Tests
 
-The [`Build and tests`](.github/workflows/checks.yaml) workflow runs on every push and pull request. It checks the syntax of `assets/main.js`, the Python scripts and the Blender shell scripts, then runs the catalogue tests. They need only Python 3 and Node.js, with no packages to install:
+The [`Build and tests`](.github/workflows/checks.yaml) workflow runs on every push and pull request. It checks the syntax of `assets/main.js`, the Python scripts and the Blender shell scripts, then runs the catalog tests. They need only Python 3 and Node.js, with no packages to install:
 
 ```bash
 node --check assets/main.js
