@@ -9,13 +9,13 @@ Python script builds its thumbnails and data file from local image assets.
 
 ```
 .
-├── index.html              # Main catalogue page
+├── index.html              # Main catalog page
 ├── .github/workflows/
 │   └── checks.yaml         # Build and tests workflow
 ├── tests/
-│   └── test_site.py        # Static catalogue tests
+│   └── test_site.py        # Static catalog tests
 ├── assets/
-│   ├── main.js             # Catalogue logic (gallery, filters, resources, lightbox)
+│   ├── main.js             # Catalog logic (gallery, filters, resources, lightbox)
 │   ├── styles.css          # Styles
 │   ├── fonts.css           # Web font declarations
 │   ├── favicon.svg

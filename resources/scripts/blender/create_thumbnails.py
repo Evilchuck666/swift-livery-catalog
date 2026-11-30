@@ -8,7 +8,7 @@ THUMB_RES_Y   = 1100
 THUMB_SAMPLES = 64
 
 # ── Camera overrides (edit these to adjust thumbnail framing) ────────────────
-# location: (X, Y, Z) metres  |  rotation_deg: (X, Y, Z) Euler degrees
+# location: (X, Y, Z) meters  |  rotation_deg: (X, Y, Z) Euler degrees
 # Omit a stem to use the scene's default camera unchanged.
 CAM_OVERRIDES = {
     "Escena": {

@@ -89,7 +89,7 @@
       "problemMatcher": []
     },
     {
-      "label": "Test: catalogue tests",
+      "label": "Test: catalog tests",
       "type": "process",
       "command": "${command:python.interpreterPath}",
       "args": ["-m", "unittest", "discover", "-v", "tests"],
@@ -103,7 +103,7 @@
       "dependsOn": [
         "Check: JavaScript syntax",
         "Check: Python and shell syntax",
-        "Test: catalogue tests"
+        "Test: catalog tests"
       ],
       "group": {
         "kind": "test",

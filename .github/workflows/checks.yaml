@@ -1,7 +1,7 @@
 name: Build and tests
 
 # Pushes and pull requests check the JavaScript, Python and shell syntax and
-# run the static catalogue tests in tests/ (ids, links, About files, sitemap
+# run the static catalog tests in tests/ (ids, links, About files, sitemap
 # and the required shots). Images and generated files are not versioned, so
 # the tests only use what is in the repository.
 
@@ -113,7 +113,7 @@ jobs:
   checks:
     needs: [changes]
     if: needs.changes.outputs.checks == 'true'
-    name: Check catalogue
+    name: Check catalog
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -134,7 +134,7 @@ jobs:
           python3 -m py_compile resources/scripts/*.py resources/scripts/blender/*.py
           for script in resources/scripts/blender/*.sh; do bash -n "$script"; done
 
-      - name: Run catalogue tests
+      - name: Run catalog tests
         run: python3 -m unittest discover -v tests
 
   result:

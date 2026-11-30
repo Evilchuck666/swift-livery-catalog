@@ -19,7 +19,7 @@
       "console": "integratedTerminal"
     },
     {
-      "name": "Python: catalogue tests",
+      "name": "Python: catalog tests",
       "type": "debugpy",
       "request": "launch",
       "module": "unittest",

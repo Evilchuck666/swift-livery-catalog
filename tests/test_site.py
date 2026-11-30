@@ -1,4 +1,4 @@
-"""Static checks for the catalogue. Standard library only: python3 -m unittest discover tests"""
+"""Static checks for the catalog. Standard library only: python3 -m unittest discover tests"""
 
 import ast
 import re
